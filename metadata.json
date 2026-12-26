@@ -1,0 +1,6 @@
+{
+  "name": "BOSS BATTLE LIVE",
+  "description": "Jeu de combat interactif automatisé pour TikTok LIVE et OBS avec arène 2D animée, événements temps réel WebSocket, panneau administrateur et mode simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

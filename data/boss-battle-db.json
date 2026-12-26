@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "settings": {
+    "selectedBossId": "ignis-dragon",
+    "difficultyMultiplier": 1,
+    "roundDurationSec": 120,
+    "autoNextDelaySec": 10,
+    "soundEnabled": true,
+    "spamCooldownMs": 850,
+    "likesPerEnergyPoint": 8,
+    "commands": {
+      "ATTAQUE": {
+        "command": "ATTAQUE",
+        "label": "Attaque",
+        "description": "Frappe directe sur le boss",
+        "aliases": [
+          "attaque",
+          "atk",
+          "att",
+          "attack",
+          "frappe",
+          "coup"
+        ],
+        "damage": 45,
+        "points": 15,
+        "shieldGain": 0,
+        "healGain": 0,
+        "energyGain": 4,
+        "color": "#fbbf24"
+      },
+      "FEU": {
+        "command": "FEU",
+        "label": "Feu",
+        "description": "Boule de feu critique",
+        "aliases": [
+          "feu",
+          "fire",
+          "flamme",
+          "mage",
+          "boom"
+        ],
+        "damage": 85,
+        "points": 28,
+        "shieldGain": 0,
+        "healGain": 0,
+        "energyGain": 6,
+        "color": "#ef4444"
+      },
+      "BOUCLIER": {
+        "command": "BOUCLIER",
+        "label": "Bouclier",
+        "description": "Renforce la défense d’équipe",
+        "aliases": [
+          "bouclier",
+          "shield",
+          "def",
+          "defense",
+          "mur"
+        ],
+        "damage": 10,
+        "points": 24,
+        "shieldGain": 18,
+        "healGain": 0,
+        "energyGain": 4,
+        "color": "#38bdf8"
+      },
+      "HEAL": {
+        "command": "HEAL",
+        "label": "Heal",
+        "description": "Soigne les points de vie du groupe",
+        "aliases": [
+          "heal",
+          "soin",
+          "soigne",
+          "vie",
+          "hp"
+        ],
+        "damage": 8,
+        "points": 24,
+        "shieldGain": 4,
+        "healGain": 16,
+        "energyGain": 4,
+        "color": "#10b981"
+      },
+      "GO": {
+        "command": "GO",
+        "label": "Go",
+        "description": "Déclenche une salve collective",
+        "aliases": [
+          "go",
+          "rush",
+          "combo",
+          "raid",
+          "team",
+          "all"
+        ],
+        "damage": 65,
+        "points": 22,
+        "shieldGain": 5,
+        "healGain": 5,
+        "energyGain": 8,
+        "color": "#f59e0b"
+      }
+    },
+    "gifts": [
+      {
+        "id": "gift-rose",
+        "name": "Rose Ardente",
+        "keyword": "rose",
+        "tier": "small",
+        "coinValue": 1,
+        "damage": 120,
+        "points": 45,
+        "shieldGain": 10,
+        "healGain": 8,
+        "energyGain": 8,
+        "effectLabel": "Pluie d’étincelles bonus"
+      },
+      {
+        "id": "gift-gg",
+        "name": "Cœur de Combat",
+        "keyword": "heart",
+        "tier": "medium",
+        "coinValue": 100,
+        "damage": 420,
+        "points": 180,
+        "shieldGain": 28,
+        "healGain": 24,
+        "energyGain": 22,
+        "effectLabel": "Impact de météores jumeaux"
+      },
+      {
+        "id": "gift-lion",
+        "name": "Comète Royale",
+        "keyword": "lion",
+        "tier": "large",
+        "coinValue": 500,
+        "damage": 980,
+        "points": 460,
+        "shieldGain": 55,
+        "healGain": 50,
+        "energyGain": 50,
+        "effectLabel": "Tempête de foudre légendaire"
+      }
+    ]
+  },
+  "stats": {
+    "totalParticipants": 0,
+    "totalCommands": 0,
+    "totalDamageDealt": 0,
+    "totalLikes": 0,
+    "totalGifts": 0,
+    "totalFollows": 0,
+    "totalShares": 0,
+    "bossesDefeated": 0,
+    "gamesPlayed": 0,
+    "gamesLost": 0,
+    "blockedSpam": 0,
+    "duplicatesIgnored": 0
+  },
+  "players": {},
+  "history": []
+}
